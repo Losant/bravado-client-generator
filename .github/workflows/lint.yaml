@@ -26,3 +26,4 @@ jobs:
         require-lockfile: true
         node-version-file: .node-version
     - run: pnpm lint
+    - run: bin/generate --help
