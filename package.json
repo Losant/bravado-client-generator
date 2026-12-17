@@ -4,7 +4,7 @@
   "description": "Code generator for Bravado API clients",
   "type": "module",
   "main": "lib/main.js",
-  "packageManager": "pnpm@12.4.2",
+  "packageManager": "pnpm@12.29.0",
   "bin": {
     "bravado-client-generator": "bin/generate"
   },
@@ -36,23 +36,22 @@
     "*.js": "eslint"
   },
   "dependencies": {
-    "axios": "^1.20.0",
-    "chalk": "^5.6.2",
-    "commander": "^15.0.0",
+    "axios": "^1.22.0",
+    "chalk": "^6.0.1",
+    "commander": "^15.1.0",
     "debug": "^4.4.3",
     "fast-json-stable-stringify": "^2.1.0",
-    "fs-extra": "^11.4.0",
-    "handlebars": "^4.7.9",
+    "fs-extra": "^11.4.1",
+    "handlebars": "^4.7.10",
     "inflection": "^3.0.2",
     "json-refs": "^3.0.15",
     "lodash": "^4.18.1",
-    "qs": "^6.16.0",
+    "qs": "^6.17.2",
     "uri-template": "^2.0.0"
   },
   "devDependencies": {
-    "@losant/eslint-config-losant": "^2.1.0",
-    "eslint": "^10.10.0",
+    "@losant/eslint-config-losant": "^3.0.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.5.1"
+    "lint-staged": "^17.7.0"
   }
 }
