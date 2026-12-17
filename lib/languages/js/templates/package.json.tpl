@@ -9,10 +9,10 @@
     "./lib/*": "./lib/*"
   },
   "dependencies": {
-    "axios": "^1.10.0",
-    "eventsource": "^4.0.0",
-    "form-data": "^4.0.3",
-    "qs": "^6.14.0",
+    "axios": "^1.22.0",
+    "eventsource": "^5.1.7",
+    "form-data": "^4.0.7",
+    "qs": "^6.17.2",
     "uri-template": "^2.0.0"
   }
 }
