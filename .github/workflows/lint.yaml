@@ -16,17 +16,13 @@ jobs:
       uses: styfle/cancel-workflow-action@d07a454dad7609a92316b57b23c9ccfd4f59af66
       with:
         access_token: ${{ github.token }}
-    - uses: actions/checkout@v2
+    - name: Checkout
+      # tag v7.0.1
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
     - name: Setup pnpm
-      # tag v5.0.0
-      uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320
+      # tag v3.1.2
+      uses: pnpm/setup@fa36a5ef7dcdefc3a7cb25655c122e00cf6e636e
       with:
-        run_install: false
-    - name: Setup Node
-      # tag v6.3.0
-      uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f
-      with:
-        node-version-file: '.node-version'
-        cache: 'pnpm'
-    - run: pnpm install --frozen-lockfile
+        require-lockfile: true
+        node-version-file: .node-version
     - run: pnpm lint
